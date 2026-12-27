@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+
+- PanClip is now source-available under the Panmorphic License 1.0. Releases up to 2.0.2 stay under Apache-2.0.
+
 ## 2.0.2 - 2026-12-23
 
 - PanClip is now at <https://github.com/panmorphic/panclip>, and its MCP Registry name is

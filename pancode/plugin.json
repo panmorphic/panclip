@@ -6,7 +6,7 @@
   "author": { "name": "Anthony Kougkas" },
   "homepage": "https://github.com/panmorphic/panclip",
   "repository": "https://github.com/panmorphic/panclip",
-  "license": "Apache-2.0",
+  "license": "LicenseRef-Panmorphic-1.0",
   "keywords": ["mcp", "clipboard", "agent-memory"],
   "extensions": { "dev.pancode": { "manifestVersion": 1, "compatibility": { "pancode": ">=0.9.0-0" } } }
 }

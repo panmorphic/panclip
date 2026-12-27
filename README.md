@@ -4,7 +4,7 @@ A clipboard MCP server for you and your coding agent: save, tag and find snippet
 
 [![Python 3.10+](https://img.shields.io/badge/python-3.10+-blue.svg)](https://www.python.org/downloads/)
 [![MCP Protocol](https://img.shields.io/badge/MCP-2026--07--28%20%2B%20legacy-orange.svg)](https://modelcontextprotocol.io)
-[![License: Apache-2.0](https://img.shields.io/badge/License-Apache_2.0-blue.svg)](https://github.com/panmorphic/panclip/blob/main/LICENSE)
+[![License: Panmorphic 1.0](https://img.shields.io/badge/License-Panmorphic_1.0-blue.svg)](https://github.com/panmorphic/panclip/blob/main/LICENSE)
 
 ## Why PanClip?
 
@@ -185,7 +185,11 @@ To cite PanClip in your work, use GitHub's **Cite this repository** button on [t
 
 ## License
 
-Apache License 2.0. See [LICENSE](https://github.com/panmorphic/panclip/blob/main/LICENSE) and [NOTICE](https://github.com/panmorphic/panclip/blob/main/NOTICE).
+PanClip is source-available under the [Panmorphic License 1.0](https://github.com/panmorphic/panclip/blob/main/LICENSE), the Apache License 2.0 with additional conditions.
+It is free for individuals, for organizations with fewer than 100 people and less than 1,000,000 US dollars in yearly revenue,
+and for noncommercial research and teaching. Other use needs a separate license, and nobody may sell it.
+
+See also the [NOTICE](https://github.com/panmorphic/panclip/blob/main/NOTICE).
 
 Copyright 2025-2026 Anthony Kougkas
 
