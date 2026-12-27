@@ -19,8 +19,8 @@ contact:
 repository-code: "https://github.com/panmorphic/panclip"
 url: "https://pypi.org/project/panclip/"
 license-url: "https://github.com/panmorphic/panclip/blob/main/LICENSE"
-version: "2.0.2"
-date-released: "2026-12-23"
+version: "2.0.3"
+date-released: "2026-12-27"
 keywords:
   - "clipboard"
   - "Model Context Protocol"

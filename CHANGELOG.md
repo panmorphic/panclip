@@ -1,6 +1,6 @@
 # Changelog
 
-## Unreleased
+## 2.0.3 - 2026-12-27
 
 - PanClip is now source-available under the Panmorphic License 1.0. Releases up to 2.0.2 stay under Apache-2.0.
 
